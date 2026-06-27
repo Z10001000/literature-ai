@@ -1,0 +1,112 @@
+/* LiteratureTracker - frontend styles */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f0f2f5;color:#1a1a2e;display:flex;min-height:100vh}
+
+/* Sidebar */
+.sidebar{width:280px;background:#1a1a2e;color:#fff;display:flex;flex-direction:column;flex-shrink:0;overflow-y:auto}
+.sidebar-inner{padding:16px}
+.sidebar h2{font-size:14px;margin:14px 0 8px;opacity:.7;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
+.sidebar h2:first-child{border-top:none;padding-top:0}
+.sb-label{font-size:12px;color:rgba(255,255,255,.7);margin-bottom:4px;display:block}
+.sb-input{width:100%;padding:7px 10px;border:1px solid rgba(255,255,255,.2);border-radius:5px;font-size:12px;background:rgba(255,255,255,.08);color:#fff;outline:none;margin-bottom:6px}
+.sb-input:focus{border-color:#4a6cf7;background:rgba(255,255,255,.12)}
+.sb-input::placeholder{color:rgba(255,255,255,.35)}
+.sb-row{display:flex;gap:6px;margin-bottom:6px}
+.sb-row .sb-input{flex:1;margin-bottom:0}
+.sb-link{font-size:11px;color:rgba(255,255,255,.5);cursor:pointer;margin-bottom:6px;display:inline-block}
+.sb-link:hover{color:#4a6cf7}
+
+/* Main area */
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.header{background:#fff;padding:10px 20px;border-bottom:1px solid #e0e0e0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.header h1{font-size:17px;font-weight:600}
+
+/* Tabs */
+.tabs{display:flex;gap:0}
+.tab-btn{padding:8px 14px;font-size:13px;cursor:pointer;background:transparent;border:none;border-bottom:2px solid transparent;color:#666;transition:all .2s}
+.tab-btn:hover{color:#1a1a2e;background:#f5f5f5}
+.tab-btn.active{color:#4a6cf7;border-bottom-color:#4a6cf7;font-weight:500}
+
+/* Content */
+.content{padding:14px;overflow-y:auto;flex:1}
+.tab-content{display:none}
+.tab-content.active{display:block}
+
+/* Cards */
+.card{background:#fff;border-radius:8px;padding:16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{font-size:14px;margin-bottom:8px;color:#444}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+
+/* Buttons */
+.btn{padding:8px 14px;border:none;border-radius:6px;font-size:13px;cursor:pointer;font-weight:500}
+.btn-primary{background:#4a6cf7;color:#fff}
+.btn-primary:hover{background:#3b5de7}
+.btn-secondary{background:#e8eaf6;color:#333}
+.btn-secondary:hover{background:#d0d4f0}
+.btn-success{background:#e8f5e9;color:#2e7d32;border:1px solid #c8e6c9}
+.btn-success:hover{background:#c8e6c9}
+.btn-danger{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+.btn-danger:hover{background:#fee2e2}
+.btn-sm{padding:4px 10px;font-size:12px}
+.btn-xs{padding:2px 8px;font-size:11px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* Badges */
+.badge{font-size:10px;padding:1px 6px;border-radius:8px;font-weight:600}
+.badge-crossref{background:#e8f5e9;color:#2e7d32}
+.badge-pubmed{background:#e3f2fd;color:#1565c0}
+.badge-openalex{background:#fff3e0;color:#e65100}
+
+/* Stats */
+.stats-bar{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px;padding:12px;background:#fff;border-radius:8px}
+.stat-item{text-align:center;min-width:70px}
+.stat-item .num{font-size:18px;font-weight:700;color:#4a6cf7}
+.stat-item .label{font-size:11px;color:#888;margin-top:2px}
+
+/* Paper preview cards */
+.preview-paper{border:1px solid #e8e8e8;border-radius:8px;padding:14px;margin-bottom:10px;background:#fff}
+.preview-paper:hover{box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.pp-title{font-size:14px;font-weight:600;color:#1a1a2e;margin-bottom:4px}
+.pp-title-zh{font-size:12px;color:#4a6cf7;margin-bottom:4px;display:none}
+.pp-meta{font-size:12px;color:#666;margin-bottom:4px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.pp-abstract{font-size:12px;color:#555;margin-bottom:6px;max-height:40px;overflow:hidden;cursor:pointer}
+.pp-abstract.expanded{max-height:500px}
+.pp-abstract-zh{font-size:12px;color:#4a6cf7;margin-bottom:6px;display:none}
+.pp-actions{display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.pp-actions select{padding:3px 6px;font-size:11px;border:1px solid #ccc;border-radius:4px}
+
+/* Toolbar */
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px;padding:10px 14px;background:#fff;border-radius:8px}
+.toolbar .count{font-size:13px;font-weight:600;margin-right:8px}
+
+/* Workspace */
+.workspace-item{display:flex;justify-content:space-between;padding:8px 12px;background:#f8f9ff;border-radius:6px;margin-bottom:4px;font-size:13px;align-items:center}
+.ws-name{cursor:pointer;font-weight:500}
+.ws-name:hover{color:#4a6cf7}
+.ws-count{background:#e8eaf6;padding:2px 8px;border-radius:10px;font-size:11px}
+
+/* Loading */
+.loading{text-align:center;padding:20px;color:#888}
+.spinner{width:22px;height:22px;border:3px solid #e0e0e0;border-top-color:#4a6cf7;border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Journal */
+.journal-checklist{max-height:120px;overflow-y:auto;font-size:11px;margin-bottom:6px;padding:4px;background:rgba(255,255,255,.05);border-radius:4px}
+.journal-checklist label{display:flex;align-items:center;gap:4px;padding:2px 0;cursor:pointer;color:rgba(255,255,255,.8)}
+.journal-checklist input{accent-color:#4a6cf7}
+.source-check{font-size:12px;margin:4px 0;display:flex;gap:10px}
+.source-check label{display:flex;align-items:center;gap:3px;cursor:pointer;color:rgba(255,255,255,.8)}
+
+/* Network graph */
+.graph-area{width:100%;min-height:600px;border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fafafa}
+
+/* Journal table */
+.journal-table{width:100%;border-collapse:collapse;font-size:13px}
+.journal-table th{text-align:left;padding:8px 12px;background:#f5f5f5;color:#666;font-weight:500;border-bottom:1px solid #e0e0e0}
+.journal-table td{padding:8px 12px;border-bottom:1px solid #f0f0f0;cursor:pointer}
+.journal-table tr:hover td{background:#f8f9ff}
+.hidden{display:none!important}
+
+/* Responsive */
+@media(max-width:900px){.sidebar{width:200px}.sidebar-inner{padding:10px}.tab-btn{padding:6px 10px;font-size:12px}}
+@media(max-width:600px){.sidebar{width:100%;max-height:300px}.main{flex-direction:column}}

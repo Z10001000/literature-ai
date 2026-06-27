@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Literature AI</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        .card { border:1px solid #ddd; padding:15px; margin:10px 0; border-radius:10px; }
+        .title { font-size:18px; font-weight:bold; }
+        .btn { margin-right:10px; padding:5px 10px; cursor:pointer; }
+    </style>
+</head>
+
+<body>
+
+<h2>Literature AI Search</h2>
+
+<input id="query" placeholder="Enter keyword..." style="width:300px;padding:8px;">
+<button onclick="search()">Search</button>
+
+<div id="results"></div>
+
+<script>
+const API = "https://literature-ai-nbjm.onrender.com"
+
+async function search() {
+    let q = document.getElementById("query").value;
+    let res = await fetch(API + "/api/search", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ query: q, rows: 10, sources: ["all"] })
+    });
+    let data = await res.json();
+    let html = "";
+    data.results.forEach(p => {
+        html += `
+        <div class="card">
+            <div class="title">${p.title || "No title"}</div>
+            <p>${p.abstract || ""}</p>
+            <small>Year: ${p.year || "N/A"}</small>
+            <br><br>
+            <button class="btn">AI分析</button>
+            <button class="btn">收藏</button>
+        </div>`;
+    });
+    document.getElementById("results").innerHTML = html;
+}
+</script>
+
+</body>
+</html>

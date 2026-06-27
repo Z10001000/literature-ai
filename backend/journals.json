@@ -1,0 +1,917 @@
+{
+  "english": [
+    [
+      "Nature",
+      "Nature",
+      50.5,
+      "ME,EE"
+    ],
+    [
+      "Science",
+      "Science",
+      44.7,
+      "ME,EE"
+    ],
+    [
+      "Nature Sustainability",
+      "Nat. Sustain.",
+      38.2,
+      "EE,ME"
+    ],
+    [
+      "Nature Climate Change",
+      "Nat. Clim. Chang.",
+      30.8,
+      "ME,EE"
+    ],
+    [
+      "Nature Water",
+      "Nat. Water",
+      38.2,
+      "WE"
+    ],
+    [
+      "Nature Ecology & Evolution",
+      "Nat. Ecol. Evol.",
+      38.2,
+      "EE"
+    ],
+    [
+      "Environmental Science & Technology",
+      "Environ. Sci. Technol.",
+      11.4,
+      "WE,EE,ME"
+    ],
+    [
+      "Water Research",
+      "Water Res.",
+      13.4,
+      "WE"
+    ],
+    [
+      "Journal of Hazardous Materials",
+      "J. Hazard. Mater.",
+      14.2,
+      "WE,ME,EE"
+    ],
+    [
+      "Environment International",
+      "Environ. Int.",
+      13.4,
+      "ME,EE"
+    ],
+    [
+      "Science of the Total Environment",
+      "Sci. Total Environ.",
+      10.8,
+      "ME,WE,EE"
+    ],
+    [
+      "Environmental Pollution",
+      "Environ. Pollut.",
+      9.9,
+      "ME,EE"
+    ],
+    [
+      "Chemical Engineering Journal",
+      "Chem. Eng. J.",
+      16.7,
+      "WE"
+    ],
+    [
+      "Journal of Cleaner Production",
+      "J. Clean. Prod.",
+      13.1,
+      "ME,EE"
+    ],
+    [
+      "Bioresource Technology",
+      "Bioresour. Technol.",
+      11.9,
+      "WE,ME"
+    ],
+    [
+      "Environmental Science & Technology Letters",
+      "Environ. Sci. Technol. Lett.",
+      10.9,
+      "WE,ME"
+    ],
+    [
+      "Water Resources Research",
+      "Water Resour. Res.",
+      5.4,
+      "WE"
+    ],
+    [
+      "Journal of Hydrology",
+      "J. Hydrol.",
+      6.8,
+      "WE"
+    ],
+    [
+      "Advances in Water Resources",
+      "Adv. Water Resour.",
+      4.1,
+      "WE"
+    ],
+    [
+      "Hydrology and Earth System Sciences",
+      "Hydrol. Earth Syst. Sci.",
+      6.3,
+      "WE"
+    ],
+    [
+      "Water Resources Management",
+      "Water Resour. Manag.",
+      5.1,
+      "WE"
+    ],
+    [
+      "Hydrological Processes",
+      "Hydrol. Process.",
+      3.4,
+      "WE"
+    ],
+    [
+      "Geophysical Research Letters",
+      "Geophys. Res. Lett.",
+      5.6,
+      "ME,EE"
+    ],
+    [
+      "Earth-Science Reviews",
+      "Earth-Sci. Rev.",
+      12.3,
+      "ME,EE"
+    ],
+    [
+      "Atmospheric Chemistry and Physics",
+      "Atmos. Chem. Phys.",
+      7.0,
+      "ME"
+    ],
+    [
+      "Atmospheric Environment",
+      "Atmos. Environ.",
+      5.0,
+      "ME"
+    ],
+    [
+      "Remote Sensing of Environment",
+      "Remote Sens. Environ.",
+      13.1,
+      "ME,EE"
+    ],
+    [
+      "Journal of Environmental Management",
+      "J. Environ. Manag.",
+      9.8,
+      "ME,WE,EE"
+    ],
+    [
+      "Chemosphere",
+      "Chemosphere",
+      8.8,
+      "WE,ME"
+    ],
+    [
+      "Separation and Purification Technology",
+      "Sep. Purif. Technol.",
+      9.0,
+      "WE"
+    ],
+    [
+      "Journal of Membrane Science",
+      "J. Membr. Sci.",
+      12.1,
+      "WE"
+    ],
+    [
+      "Desalination",
+      "Desalination",
+      9.9,
+      "WE"
+    ],
+    [
+      "Ecotoxicology and Environmental Safety",
+      "Ecotoxicol. Environ. Saf.",
+      6.9,
+      "ME"
+    ],
+    [
+      "Marine Pollution Bulletin",
+      "Mar. Pollut. Bull.",
+      6.1,
+      "WE,ME"
+    ],
+    [
+      "Global Change Biology",
+      "Glob. Chang. Biol.",
+      12.1,
+      "EE"
+    ],
+    [
+      "Ecology Letters",
+      "Ecol. Lett.",
+      10.6,
+      "EE"
+    ],
+    [
+      "Ecological Engineering",
+      "Ecol. Eng.",
+      3.8,
+      "WE,EE"
+    ],
+    [
+      "Ecological Indicators",
+      "Ecol. Indic.",
+      6.9,
+      "ME,EE"
+    ],
+    [
+      "Geoderma",
+      "Geoderma",
+      7.8,
+      "EE"
+    ],
+    [
+      "Catena",
+      "Catena",
+      6.4,
+      "EE"
+    ],
+    [
+      "Soil Biology & Biochemistry",
+      "Soil Biol. Biochem.",
+      9.2,
+      "EE"
+    ],
+    [
+      "Agriculture Ecosystems & Environment",
+      "Agric. Ecosyst. Environ.",
+      6.6,
+      "EE"
+    ],
+    [
+      "Applied Energy",
+      "Appl. Energy",
+      11.7,
+      "ME"
+    ],
+    [
+      "Renewable & Sustainable Energy Reviews",
+      "Renew. Sustain. Energy Rev.",
+      16.3,
+      "ME"
+    ],
+    [
+      "Ecological Economics",
+      "Ecol. Econ.",
+      5.6,
+      "EE,ME"
+    ],
+    [
+      "Environmental Science & Policy",
+      "Environ. Sci. Policy",
+      6.1,
+      "ME"
+    ],
+    [
+      "Bioresource Technology Reports",
+      "Bioresour. Technol. Rep.",
+      3.8,
+      "WE"
+    ],
+    [
+      "Journal of Environmental Chemical Engineering",
+      "J. Environ. Chem. Eng.",
+      7.8,
+      "WE"
+    ],
+    [
+      "Environmental Research Letters",
+      "Environ. Res. Lett.",
+      6.7,
+      "ME,EE"
+    ],
+    [
+      "One Earth",
+      "One Earth",
+      14.7,
+      "ME,EE"
+    ],
+    [
+      "PNAS",
+      "Proc. Natl. Acad. Sci. U.S.A.",
+      11.5,
+      "ME,EE"
+    ],
+    [
+      "Science Advances",
+      "Sci. Adv.",
+      14.9,
+      "ME,EE,WE"
+    ],
+    [
+      "Resources Conservation and Recycling",
+      "Resour. Conserv. Recycl.",
+      13.2,
+      "ME"
+    ],
+    [
+      "Sustainable Cities and Society",
+      "Sustain. Cities Soc.",
+      13.1,
+      "ME"
+    ],
+    [
+      "Environmental Research",
+      "Environ. Res.",
+      6.4,
+      "ME,WE"
+    ],
+    [
+      "Environmental Health Perspectives",
+      "Environ. Health Perspect.",
+      10.6,
+      "ME"
+    ],
+    [
+      "Global Ecology and Biogeography",
+      "Glob. Ecol. Biogeogr.",
+      6.4,
+      "EE"
+    ],
+    [
+      "Journal of Applied Ecology",
+      "J. Appl. Ecol.",
+      6.6,
+      "EE"
+    ],
+    [
+      "Landscape Ecology",
+      "Landsc. Ecol.",
+      4.9,
+      "EE"
+    ],
+    [
+      "Landscape and Urban Planning",
+      "Landsc. Urban Plan.",
+      6.4,
+      "EE"
+    ],
+    [
+      "Plant and Soil",
+      "Plant Soil",
+      4.4,
+      "EE"
+    ],
+    [
+      "Ecological Modelling",
+      "Ecol. Model.",
+      2.9,
+      "EE"
+    ],
+    [
+      "Frontiers in Ecology and the Environment",
+      "Front. Ecol. Environ.",
+      9.8,
+      "EE"
+    ],
+    [
+      "Land Degradation & Development",
+      "Land Degrad. Dev.",
+      5.3,
+      "EE"
+    ],
+    [
+      "Journal of Ecology",
+      "J. Ecol.",
+      5.9,
+      "EE"
+    ],
+    [
+      "Ecology",
+      "Ecology",
+      5.5,
+      "EE"
+    ],
+    [
+      "Ecosystems",
+      "Ecosystems",
+      4.3,
+      "EE"
+    ],
+    [
+      "Journal of Biogeography",
+      "J. Biogeogr.",
+      3.6,
+      "EE"
+    ],
+    [
+      "Biogeochemistry",
+      "Biogeochemistry",
+      4.2,
+      "EE"
+    ],
+    [
+      "Journal of Geophysical Research-Biogeosciences",
+      "J. Geophys. Res.-Biogeo.",
+      3.9,
+      "EE"
+    ],
+    [
+      "Journal of Geophysical Research-Atmospheres",
+      "J. Geophys. Res.-Atmos.",
+      4.4,
+      "ME"
+    ],
+    [
+      "Atmospheric Research",
+      "Atmos. Res.",
+      5.6,
+      "ME"
+    ],
+    [
+      "Air Quality Atmosphere & Health",
+      "Air Qual. Atmos. Health",
+      3.1,
+      "ME"
+    ],
+    [
+      "Atmospheric Measurement Techniques",
+      "Atmos. Meas. Tech.",
+      4.0,
+      "ME"
+    ],
+    [
+      "Indoor Air",
+      "Indoor Air",
+      5.8,
+      "ME"
+    ],
+    [
+      "Marine Environmental Research",
+      "Mar. Environ. Res.",
+      3.2,
+      "WE,ME"
+    ],
+    [
+      "Estuarine Coastal and Shelf Science",
+      "Estuar. Coast. Shelf Sci.",
+      2.9,
+      "WE"
+    ],
+    [
+      "Continental Shelf Research",
+      "Cont. Shelf Res.",
+      2.3,
+      "WE"
+    ],
+    [
+      "Progress in Oceanography",
+      "Prog. Oceanogr.",
+      4.2,
+      "WE"
+    ],
+    [
+      "Journal of Marine Systems",
+      "J. Mar. Syst.",
+      2.8,
+      "WE"
+    ],
+    [
+      "Estuaries and Coasts",
+      "Estuaries Coasts",
+      2.7,
+      "WE"
+    ],
+    [
+      "Water Resources Management",
+      "Water Resour. Manag.",
+      5.1,
+      "WE"
+    ],
+    [
+      "Environmental Science and Pollution Research",
+      "Environ. Sci. Pollut. Res.",
+      3.2,
+      "ME,WE"
+    ],
+    [
+      "Energy",
+      "Energy",
+      9.0,
+      "ME"
+    ],
+    [
+      "Building and Environment",
+      "Build. Environ.",
+      7.3,
+      "ME"
+    ],
+    [
+      "Environmental Impact Assessment Review",
+      "Environ. Impact Assess. Rev.",
+      7.3,
+      "ME"
+    ],
+    [
+      "Journal of Environmental Economics and Management",
+      "J. Environ. Econ. Manag.",
+      5.0,
+      "ME"
+    ],
+    [
+      "Environmental Toxicology and Chemistry",
+      "Environ. Toxicol. Chem.",
+      3.7,
+      "ME"
+    ],
+    [
+      "Toxicology Letters",
+      "Toxicol. Lett.",
+      2.9,
+      "ME"
+    ],
+    [
+      "Food and Chemical Toxicology",
+      "Food Chem. Toxicol.",
+      4.4,
+      "ME"
+    ],
+    [
+      "Regulatory Toxicology and Pharmacology",
+      "Regul. Toxicol. Pharmacol.",
+      2.9,
+      "ME"
+    ],
+    [
+      "Journal of Toxicology and Environmental Health Part A",
+      "J. Toxicol. Environ. Health A",
+      2.3,
+      "ME"
+    ],
+    [
+      "Mutation Research-Reviews in Mutation Research",
+      "Mutat. Res.-Rev. Mutat.",
+      6.5,
+      "ME"
+    ],
+    [
+      "Journal of Aerosol Science",
+      "J. Aerosol Sci.",
+      4.0,
+      "ME"
+    ],
+    [
+      "Journal of Exposure Science & Environmental Epidemiology",
+      "J. Expo. Sci. Environ. Epidemiol.",
+      6.0,
+      "ME"
+    ],
+    [
+      "Environmental Health",
+      "Environ. Health",
+      5.7,
+      "ME"
+    ],
+    [
+      "Toxicological Sciences",
+      "Toxicol. Sci.",
+      3.9,
+      "ME"
+    ],
+    [
+      "Aquatic Toxicology",
+      "Aquat. Toxicol.",
+      4.3,
+      "WE"
+    ],
+    [
+      "Water Resources Management",
+      "Water Resour. Manag.",
+      5.1,
+      "WE"
+    ],
+    [
+      "Ecosystem Health and Sustainability",
+      "Ecosyst. Health Sustain.",
+      4.1,
+      "EE"
+    ],
+    [
+      "Deep-Sea Research Part I",
+      "Deep-Sea Res. I",
+      2.4,
+      "WE"
+    ],
+    [
+      "Ocean Modelling",
+      "Ocean Model.",
+      2.6,
+      "WE"
+    ],
+    [
+      "Journal of Environmental Quality",
+      "J. Environ. Qual.",
+      3.3,
+      "ME,EE"
+    ]
+  ],
+  "chinese": [
+    [
+      "中国科学:地球科学",
+      "Sci. Sin. Terrae",
+      5.0,
+      "ME,EE"
+    ],
+    [
+      "科学通报",
+      "Chin. Sci. Bull.",
+      4.0,
+      "ME,EE"
+    ],
+    [
+      "环境科学",
+      "Environ. Sci.",
+      3.5,
+      "ME,WE"
+    ],
+    [
+      "环境科学学报",
+      "Acta Sci. Circumstantiae",
+      2.5,
+      "ME,WE"
+    ],
+    [
+      "中国环境科学",
+      "China Environ. Sci.",
+      3.0,
+      "ME,WE"
+    ],
+    [
+      "环境科学研究",
+      "Res. Environ. Sci.",
+      2.5,
+      "ME"
+    ],
+    [
+      "环境工程学报",
+      "Chin. J. Environ. Eng.",
+      1.5,
+      "WE"
+    ],
+    [
+      "环境工程",
+      "Environ. Eng.",
+      1.0,
+      "WE"
+    ],
+    [
+      "环境科学与技术",
+      "Environ. Sci. Technol. (China)",
+      2.0,
+      "ME,WE"
+    ],
+    [
+      "环境化学",
+      "Environ. Chem.",
+      2.0,
+      "ME"
+    ],
+    [
+      "环境生态学",
+      "Environ. Ecol.",
+      1.0,
+      "EE"
+    ],
+    [
+      "生态学报",
+      "Acta Ecol. Sin.",
+      3.5,
+      "EE"
+    ],
+    [
+      "应用生态学报",
+      "Chin. J. Appl. Ecol.",
+      2.8,
+      "EE"
+    ],
+    [
+      "生态学杂志",
+      "Chin. J. Ecol.",
+      2.0,
+      "EE"
+    ],
+    [
+      "生态毒理学报",
+      "Asian J. Ecotoxicol.",
+      1.5,
+      "ME"
+    ],
+    [
+      "生态与农村环境学报",
+      "J. Ecol. Rural Environ.",
+      2.0,
+      "EE"
+    ],
+    [
+      "生物多样性",
+      "Biodivers. Sci.",
+      2.0,
+      "EE"
+    ],
+    [
+      "湿地科学",
+      "Wetl. Sci.",
+      1.8,
+      "EE,WE"
+    ],
+    [
+      "湖泊科学",
+      "J. Lake Sci.",
+      2.5,
+      "WE"
+    ],
+    [
+      "水利学报",
+      "J. Hydraul. Eng.",
+      3.0,
+      "WE"
+    ],
+    [
+      "水科学进展",
+      "Adv. Water Sci.",
+      3.5,
+      "WE"
+    ],
+    [
+      "水资源保护",
+      "Water Resour. Prot.",
+      2.0,
+      "WE"
+    ],
+    [
+      "水文",
+      "J. China Hydrol.",
+      1.5,
+      "WE"
+    ],
+    [
+      "地理学报",
+      "Acta Geogr. Sin.",
+      4.0,
+      "ME,EE"
+    ],
+    [
+      "地理研究",
+      "Geogr. Res.",
+      3.0,
+      "ME,EE"
+    ],
+    [
+      "地理科学",
+      "Sci. Geogr. Sin.",
+      3.0,
+      "ME,EE"
+    ],
+    [
+      "地理科学进展",
+      "Prog. Geogr.",
+      3.5,
+      "ME,EE"
+    ],
+    [
+      "地球科学进展",
+      "Adv. Earth Sci.",
+      3.0,
+      "ME,EE"
+    ],
+    [
+      "岩土工程学报",
+      "Chin. J. Geotech. Eng.",
+      2.5,
+      "WE"
+    ],
+    [
+      "中国给水排水",
+      "China Water Wastewater",
+      1.0,
+      "WE"
+    ],
+    [
+      "给水排水",
+      "Water Wastewater Eng.",
+      1.0,
+      "WE"
+    ],
+    [
+      "水处理技术",
+      "Technol. Water Treat.",
+      1.5,
+      "WE"
+    ],
+    [
+      "工业水处理",
+      "Ind. Water Treat.",
+      1.0,
+      "WE"
+    ],
+    [
+      "农业环境科学学报",
+      "J. Agro-Environ. Sci.",
+      2.5,
+      "EE,ME"
+    ],
+    [
+      "土壤学报",
+      "Acta Pedol. Sin.",
+      3.0,
+      "EE"
+    ],
+    [
+      "水土保持学报",
+      "J. Soil Water Conserv.",
+      2.5,
+      "EE"
+    ],
+    [
+      "农业工程学报",
+      "Trans. Chin. Soc. Agric. Eng.",
+      3.0,
+      "EE"
+    ],
+    [
+      "气候变化研究进展",
+      "Clim. Chang. Res.",
+      2.5,
+      "ME"
+    ],
+    [
+      "气象学报",
+      "Acta Meteorol. Sin.",
+      2.5,
+      "ME"
+    ],
+    [
+      "大气科学",
+      "Chin. J. Atmos. Sci.",
+      2.5,
+      "ME"
+    ],
+    [
+      "中国环境监测",
+      "Environ. Monit. China",
+      1.5,
+      "ME"
+    ],
+    [
+      "环境保护",
+      "Environ. Prot.",
+      1.0,
+      "ME"
+    ],
+    [
+      "中国环境管理",
+      "Chin. J. Environ. Manag.",
+      2.0,
+      "ME"
+    ],
+    [
+      "安全与环境学报",
+      "J. Saf. Environ.",
+      2.0,
+      "ME"
+    ],
+    [
+      "城市发展研究",
+      "Urban Dev. Stud.",
+      2.5,
+      "ME"
+    ],
+    [
+      "环境与健康杂志",
+      "J. Environ. Health",
+      1.5,
+      "ME"
+    ],
+    [
+      "卫生研究",
+      "J. Hyg. Res.",
+      1.5,
+      "ME"
+    ],
+    [
+      "毒理学杂志",
+      "J. Toxicol.",
+      1.0,
+      "ME"
+    ]
+  ],
+  "tag_map": {
+    "WE": "Water/Environment 水环境",
+    "ME": "Multi/Environment 综合环境",
+    "EE": "Ecology/Ecosystem 生态"
+  }
+}
