@@ -1,51 +1,157 @@
-﻿<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <title>Literature AI</title>
-    <style>
-        body { font-family: Arial; margin: 40px; }
-        .card { border:1px solid #ddd; padding:15px; margin:10px 0; border-radius:10px; }
-        .title { font-size:18px; font-weight:bold; }
-        .btn { margin-right:10px; padding:5px 10px; cursor:pointer; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>LiteratureTracker</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<div class="sidebar">
+<div class="sidebar-inner">
+  <h2 style="margin-top:0;font-size:20px;opacity:1">LiteratureTracker</h2>
+  <span class="sb-label">DeepSeek API Key</span>
+  <input class="sb-input" id="apiKey" type="password" placeholder="sk-...">
+  <h2>Stats</h2>
+  <div class="stats-bar" style="flex-direction:column;background:transparent;padding:0;gap:6px">
+    <div class="stat-item" style="text-align:left;display:flex;justify-content:space-between">
+      <span class="label">Papers</span><span class="num" id="sTotal" style="font-size:16px">0</span>
+    </div>
+    <div class="stat-item" style="text-align:left;display:flex;justify-content:space-between">
+      <span class="label">Analyzed</span><span class="num" id="sAnalyzed" style="font-size:16px">0</span>
+    </div>
+    <div class="stat-item" style="text-align:left;display:flex;justify-content:space-between">
+      <span class="label">Avg IF</span><span class="num" id="sAvgIf" style="font-size:16px">0</span>
+    </div>
+    <div class="stat-item" style="text-align:left;display:flex;justify-content:space-between">
+      <span class="label">Avg Score</span><span class="num" id="sAvgScore" style="font-size:16px">0</span>
+    </div>
+  </div>
+  <h2>Journal Filter</h2>
+  <div class="journal-checklist" id="journalChecklist"></div>
+  <h2>Sources</h2>
+  <div class="source-check">
+    <label><input type="checkbox" class="srcFilter" value="crossref" checked> CrossRef</label>
+    <label><input type="checkbox" class="srcFilter" value="pubmed" checked> PubMed</label>
+    <label><input type="checkbox" class="srcFilter" value="openalex" checked> OpenAlex</label>
+  </div>
+</div></div>
 
-<h2>Literature AI Search</h2>
+<div class="main">
+  <div class="header">
+    <h1>LiteratureTracker</h1>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab(1)">Search</button>
+      <button class="tab-btn" onclick="switchTab(2)">Workspaces</button>
+      <button class="tab-btn" onclick="switchTab(3)">Library</button>
+      <button class="tab-btn" onclick="switchTab(4)">Journals</button>
+      <button class="tab-btn" onclick="switchTab(5)">Graph</button>
+    </div>
+  </div>
 
-<input id="query" placeholder="Enter keyword..." style="width:300px;padding:8px;">
-<button onclick="search()">Search</button>
+  <div class="content">
+    <!-- Tab 1: Search -->
+    <div id="tab1" class="tab-content active">
+      <div class="card">
+        <h3>Search papers</h3>
+        <div class="row">
+          <input class="sb-input" id="searchQuery" placeholder="Keywords" style="background:#fff;color:#333;max-width:400px;flex:1">
+          <button class="btn btn-primary" onclick="doSearch()">Search</button>
+          <button class="btn btn-secondary" onclick="fetchToday()">Today's Hot</button>
+        </div>
+        <div class="row" style="font-size:12px;color:#888">
+          <input class="sb-input" id="yearFrom" placeholder="Year from" style="width:100px;background:#fff;color:#333">
+          <input class="sb-input" id="yearTo" placeholder="Year to" style="width:100px;background:#fff;color:#333">
+          <input class="sb-input" id="ifMin" placeholder="IF min" style="width:80px;background:#fff;color:#333">
+          <input class="sb-input" id="ifMax" placeholder="IF max" style="width:80px;background:#fff;color:#333">
+          <select id="rowsSelect" style="padding:4px 8px;font-size:12px;border:1px solid #ccc;border-radius:4px">
+            <option value="10">10 rows</option>
+            <option value="20" selected>20 rows</option>
+            <option value="50">50 rows</option>
+          </select>
+        </div>
+      </div>
+      <div class="toolbar" id="previewToolbar" style="display:none">
+        <span class="count">Results: <span id="previewCount">0</span></span>
+        <button class="btn btn-success btn-sm" onclick="acceptAllResults()">Accept All</button>
+        <button class="btn btn-secondary btn-sm" onclick="clearPreview()">Clear</button>
+        <button class="btn btn-secondary btn-sm" onclick="sortBy('if')">Sort by IF</button>
+        <button class="btn btn-secondary btn-sm" onclick="sortBy('year')">Sort by Year</button>
+      </div>
+      <div id="previewArea">
+        <div class="card" style="text-align:center;padding:40px;color:#888">
+          <p style="font-size:24px;margin-bottom:12px">Search</p>
+          <p>Search crossref / pubmed / openalex for papers</p>
+        </div>
+      </div>
+    </div>
 
-<div id="results"></div>
+    <!-- Tab 2: Workspaces -->
+    <div id="tab2" class="tab-content">
+      <div class="card">
+        <h3>Create workspace</h3>
+        <div class="row">
+          <input class="sb-input" id="wsName" placeholder="Workspace name" style="background:#fff;color:#333;max-width:300px">
+          <button class="btn btn-primary" onclick="createWorkspace()">Create</button>
+        </div>
+      </div>
+      <div id="workspaceList"></div>
+      <div id="wsPapers"></div>
+    </div>
 
-<script>
-const API = "https://literature-ai-nbjm.onrender.com"
+    <!-- Tab 3: Library -->
+    <div id="tab3" class="tab-content">
+      <div class="stats-bar">
+        <div class="stat-item"><div class="num" id="pTotal">0</div><div class="label">Total</div></div>
+        <div class="stat-item"><div class="num" id="pAnalyzed">0</div><div class="label">Analyzed</div></div>
+        <div class="stat-item"><div class="num" id="pAvgIf">0</div><div class="label">Avg IF</div></div>
+        <div class="stat-item"><div class="num" id="pAvgScore">0</div><div class="label">Avg Score</div></div>
+      </div>
+      <div class="toolbar">
+        <select id="wsFilter" onchange="loadPapers()"><option value="">All workspaces</option></select>
+        <button class="btn btn-secondary btn-sm" onclick="loadPapers()">Refresh</button>
+        <button class="btn btn-secondary btn-sm" onclick="exportPapers('ris')">Export RIS</button>
+        <button class="btn btn-secondary btn-sm" onclick="exportPapers('bib')">Export BibTeX</button>
+        <button class="btn btn-primary btn-sm" onclick="batchAnalyze()">Batch AI Analyze</button>
+      </div>
+      <div id="paperList"></div>
+    </div>
 
-async function search() {
-    let q = document.getElementById("query").value;
-    let res = await fetch(API + "/api/search", {
-        method: "POST",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({ query: q, rows: 10, sources: ["all"] })
-    });
-    let data = await res.json();
-    let html = "";
-    data.results.forEach(p => {
-        html += `
-        <div class="card">
-            <div class="title">${p.title || "No title"}</div>
-            <p>${p.abstract || ""}</p>
-            <small>Year: ${p.year || "N/A"}</small>
-            <br><br>
-            <button class="btn">AI分析</button>
-            <button class="btn">收藏</button>
-        </div>`;
-    });
-    document.getElementById("results").innerHTML = html;
-}
-</script>
+    <!-- Tab 4: Journals -->
+    <div id="tab4" class="tab-content">
+      <div class="card">
+        <h3>Journal IF Database</h3>
+        <table class="journal-table">
+          <thead><tr><th>Journal</th><th>Abbreviation</th><th>IF</th><th>Tags</th><th>Cat</th></tr></thead>
+          <tbody id="journalBody"></tbody>
+        </table>
+      </div>
+      <div class="card" id="journalDist"></div>
+    </div>
 
+    <!-- Tab 5: Graph -->
+    <div id="tab5" class="tab-content">
+      <div class="card">
+        <h3>Paper Network Graph</h3>
+        <div class="row">
+          <label>Similarity threshold:
+            <input type="range" id="graphThreshold" min="0" max="1" step="0.05" value="0.3">
+            <span id="thresholdVal">0.30</span>
+          </label>
+          <label>Min AI score:
+            <input type="range" id="graphMinScore" min="0" max="10" step="0.5" value="0">
+            <span id="minScoreVal">0.0</span>
+          </label>
+          <button class="btn btn-primary" onclick="generateGraph()">Generate</button>
+        </div>
+      </div>
+      <div class="graph-area" id="graphArea">
+        <div style="text-align:center;padding:60px;color:#888">Click Generate to view paper network</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<script src="app.js"></script>
 </body>
 </html>
